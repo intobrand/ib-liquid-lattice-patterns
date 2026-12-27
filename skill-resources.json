@@ -1,0 +1,41 @@
+{
+  "name": "Liquid Lattice Patterns",
+  "version": "1.0.0",
+  "files": [
+    {
+      "id": "resource:LICENSE.txt",
+      "path": "LICENSE.txt",
+      "media_type": "text/plain",
+      "bytes": 1255,
+      "sha256": "22ce693417ea35c740db591f0c9df5ea38cb2d8c7390b31f6df1de5d4b5d9673"
+    },
+    {
+      "id": "resource:README.md",
+      "path": "README.md",
+      "media_type": "text/markdown",
+      "bytes": 1221,
+      "sha256": "d37db25c0a11007bddabc0dc4a59840cee2ea04ffe020745f19e8a6f802a479f"
+    },
+    {
+      "id": "resource:SKILL.md",
+      "path": "SKILL.md",
+      "media_type": "text/markdown",
+      "bytes": 5047,
+      "sha256": "61ed648aff39bd3f86d2ccd300b339248f89a44715cb21dce45dd560456adc2a"
+    },
+    {
+      "id": "resource:scripts/generate_pattern.py",
+      "path": "scripts/generate_pattern.py",
+      "media_type": "text/x-python",
+      "bytes": 11807,
+      "sha256": "f0e6fb0c729b0463233f7ff94c01fe8dac81dab4d08ce2042b48ddeacf941b4f"
+    },
+    {
+      "id": "resource:spec.json",
+      "path": "spec.json",
+      "media_type": "application/json",
+      "bytes": 877,
+      "sha256": "78225db90ee0401eb3a7cfa31a4f141e6271d85d5e41a5f83e64d378dc21e0e7"
+    }
+  ]
+}

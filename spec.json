@@ -1,0 +1,42 @@
+{
+  "name": "ib-liquid-lattice-patterns",
+  "slug": "ib-liquid-lattice-patterns",
+  "version": "1.0.0",
+  "category": "pattern",
+  "medium": "pure-vector-svg",
+  "canvas": {
+    "viewBox": "0 0 480 480",
+    "width": 480,
+    "height": 480,
+    "safe_margin": 40,
+    "active_zone": [
+      40,
+      40,
+      440,
+      440
+    ],
+    "background": "transparent"
+  },
+  "lattice": {
+    "grid": "4x4",
+    "pitch": 100.0,
+    "node_radius": 47.6,
+    "concave_fillet_radius": 52.4,
+    "uniform_gap": 4.8,
+    "bezier_kappa": 0.55228475
+  },
+  "color_contract": {
+    "model": "single-ink",
+    "default_ink": "#0B4F3A",
+    "supports_currentColor": true,
+    "filters_allowed": false,
+    "clip_paths_allowed": false
+  },
+  "modes": [
+    "solid-totem",
+    "photo-clipping-mask"
+  ],
+  "default_ink": "#0B4F3A",
+  "display_name": "Liquid Lattice Patterns",
+  "count": 20
+}
