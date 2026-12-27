@@ -1,5 +1,15 @@
 # Liquid Lattice Patterns (`ib-liquid-lattice-patterns`)
 
+[Preview 20 patterns](https://intobrand.design/patterns/liquid-lattice) · [Download finished files](https://intobrand.design/liquid-lattice-assets.zip) · [License](LICENSE.txt)
+
+Install the standalone Skill for v1.0.0 with
+
+```sh
+npx skills add intobrand/ib-liquid-lattice-patterns
+```
+
+The [Source ZIP](https://intobrand.design/liquid-lattice-source.zip) includes the finished files and the Skill.
+
 Pure-vector modular brand pattern system built on a `4×4` circular lattice with mathematically uniform `4.8px` gaps, `C1`-tangent orthogonal capsules, and 45-degree liquid bridges.
 
 ## Highlights
@@ -13,6 +23,3 @@ See `SKILL.md` for complete geometry rules, color pairings, and generation comma
 Showcase photographs and layouts are not part of this asset download.
 
 The current package is offered under the included intobrand Free Commercial License v1.0. Historical copies under MIT retain their existing rights.
-
-
-Finished files are available separately at https://intobrand.design/liquid-lattice-assets.zip . The full Source archive includes the assets and the Skill.
